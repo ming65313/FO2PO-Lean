@@ -3,7 +3,9 @@
 This repository formalizes two results in Lean 4. General satisfiability for two-variable first-order logic with one distinguished strict partial order is **decidable** and **2-EXPTIME-hard**. The lower bound already holds when every other relation symbol is unary.
 
 **The complexity upper bounds are still being formalized.** The remaining goals are a 2-EXPTIME upper bound for the original and monadic sentence encodings, and an EXPTIME upper bound for the explicit normal form.
+## Contributors
 
+Yingying Wei (魏莹莹) and Hanqing Sun (孙汉清) also contributed to the Lean 4 formalization.
 ## Scope
 
 Formulas use two reusable variables, equality, one strict partial order, and a finite relational signature of arbitrary arities. A model has a nonempty domain. The distinguished relation is irreflexive and transitive. General satisfiability allows both finite and infinite models.
