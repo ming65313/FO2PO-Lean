@@ -1,0 +1,15 @@
+/.lake/
+/.build.log
+/.proof-cache/
+*.olean
+*.olean.*
+*.ilean
+*.trace
+*.log
+*.tmp
+*.swp
+*~
+.DS_Store
+Thumbs.db
+/.vscode/
+/.idea/

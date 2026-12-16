@@ -1,0 +1,5 @@
+name = "fo2po"
+defaultTargets = ["FO2PO"]
+
+[[lean_lib]]
+name = "FO2PO"
